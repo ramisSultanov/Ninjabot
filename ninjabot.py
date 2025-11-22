@@ -35,7 +35,7 @@ CONFIRM_KEY = keyboard.Key.space
 CANCEL_KEY = keyboard.Key.esc
 
 # ---- Motion / blob detection ----
-FRAME_DIFF_THRESH = 18        # grayscale diff threshold for motion mask
+FRAME_DIFF_THRESH = 15        # grayscale diff threshold for motion mask
 KERNEL_SIZE = 5               # morphology kernel size
 
 # ---- Scale-invariant blob filters ----
